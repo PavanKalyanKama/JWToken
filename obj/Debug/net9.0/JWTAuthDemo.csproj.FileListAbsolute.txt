@@ -41,3 +41,14 @@ D:\Dotnet practice\JWTAuthDemo\obj\Debug\net9.0\refint\JWTAuthDemo.dll
 D:\Dotnet practice\JWTAuthDemo\obj\Debug\net9.0\JWTAuthDemo.pdb
 D:\Dotnet practice\JWTAuthDemo\obj\Debug\net9.0\JWTAuthDemo.genruntimeconfig.cache
 D:\Dotnet practice\JWTAuthDemo\obj\Debug\net9.0\ref\JWTAuthDemo.dll
+d:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\web.config
+d:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\appsettings.Development.json
+d:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\appsettings.json
+d:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\JWTAuthDemo.deps.json
+d:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\JWTAuthDemo.runtimeconfig.json
+d:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\JWTAuthDemo.staticwebassets.endpoints.json
+D:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\publish\web.config
+D:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\publish\appsettings.Development.json
+D:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\publish\JWTAuthDemo.deps.json
+D:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\publish\JWTAuthDemo.runtimeconfig.json
+D:\Dotnet practice\JWTAuthDemo\bin\Debug\net9.0\publish\publish\JWTAuthDemo.staticwebassets.endpoints.json

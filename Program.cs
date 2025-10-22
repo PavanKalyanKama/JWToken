@@ -77,7 +77,6 @@ app.UseAuthorization();
 app.MapControllers();
 
 // ✅ Automatically open Swagger in browser
-// ✅ Automatically open Swagger in browser
 app.Lifetime.ApplicationStarted.Register(() =>
 {
     var url = "https://localhost:5121/swagger";

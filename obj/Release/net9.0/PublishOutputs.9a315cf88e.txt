@@ -1,6 +1,17 @@
 D:\Dotnet practice\JWTAuthDemo\publish\JWTAuthDemo.exe
+D:\Dotnet practice\JWTAuthDemo\publish\publish\publish\web.config
+D:\Dotnet practice\JWTAuthDemo\publish\publish\web.config
 D:\Dotnet practice\JWTAuthDemo\publish\appsettings.Development.json
 D:\Dotnet practice\JWTAuthDemo\publish\appsettings.json
+D:\Dotnet practice\JWTAuthDemo\publish\publish\appsettings.Development.json
+D:\Dotnet practice\JWTAuthDemo\publish\publish\appsettings.json
+D:\Dotnet practice\JWTAuthDemo\publish\publish\JWTAuthDemo.deps.json
+D:\Dotnet practice\JWTAuthDemo\publish\publish\JWTAuthDemo.runtimeconfig.json
+D:\Dotnet practice\JWTAuthDemo\publish\publish\JWTAuthDemo.staticwebassets.endpoints.json
+D:\Dotnet practice\JWTAuthDemo\publish\publish\publish\appsettings.Development.json
+D:\Dotnet practice\JWTAuthDemo\publish\publish\publish\JWTAuthDemo.deps.json
+D:\Dotnet practice\JWTAuthDemo\publish\publish\publish\JWTAuthDemo.runtimeconfig.json
+D:\Dotnet practice\JWTAuthDemo\publish\publish\publish\JWTAuthDemo.staticwebassets.endpoints.json
 D:\Dotnet practice\JWTAuthDemo\publish\JWTAuthDemo.dll
 D:\Dotnet practice\JWTAuthDemo\publish\JWTAuthDemo.deps.json
 D:\Dotnet practice\JWTAuthDemo\publish\JWTAuthDemo.runtimeconfig.json
